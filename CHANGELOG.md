@@ -1,3 +1,4 @@
+#### 2026-12-17 - 1.2.7
 * Append rpm release number for EOL 7.x with backported fixes (e.g. 7.4.33-12).
 
 #### 2025-04-02 - 1.2.6
