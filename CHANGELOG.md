@@ -1,3 +1,5 @@
+* Append rpm release number for EOL 7.x with backported fixes (e.g. 7.4.33-12).
+
 #### 2025-04-02 - 1.2.6
 * Allow setting PHP 8.4 deprecated settings to false to omit from php.ini.
 
